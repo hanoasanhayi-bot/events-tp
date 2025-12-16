@@ -1,0 +1,91 @@
+.header {
+  background: pink;
+  padding: 10px;
+  text-align: center;
+}
+
+.t {
+  color: #000000;
+  margin: 0;
+}
+
+.ev {
+  color: #000000;
+  font-size: 12px;
+}
+
+.form {
+  padding: 10px;
+}
+
+.form-box {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.input {
+  padding: 6px;
+  border: 1px solid pink;
+}
+
+.btn {
+  background: pink;
+  color: #000000;
+  border: none;
+  padding: 6px;
+}
+
+.event {
+  padding: 6px;
+}
+
+.event-card {
+  border: 1px solid rgb(8, 8, 8);
+  padding: 8px;
+}
+
+.event-title {
+  margin: 0;
+  color: pink;
+}
+
+.info,
+.desc {
+  font-size: 12px;
+}
+
+.h {
+  margin-top: 5px;
+}
+
+.btn {
+  background: pink;
+  border: none;
+  margin-right: 4px;
+}
+
+.container {
+  padding: 10px;
+}
+
+.add-btn {
+  background: pink;
+  border: none;
+  padding: 6px;
+  margin: 10px 0;
+}
+
+.event-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.search {
+  padding: 6px;
+}
+
+.search .input {
+  margin-right: 6px;
+}
